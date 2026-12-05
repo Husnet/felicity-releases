@@ -1,9 +1,9 @@
 {
- "v": "2.7",
- "code": 18,
- "apk": "https://raw.githubusercontent.com/Husnet/felicity-releases/main/Felicity-Gubreleme-2.7.apk",
- "notes": "Yeni: Hava durumu (Anamur) — 7 günlük tahmin, don/rüzgâr/Botrytis uyarıları; yapay zekâ asistanı tavsiyelerinde hava durumunu dikkate alıyor.",
- "size": 2078781,
- "sha256": "112525a44041a925532508df4f94154b1b65c2d46c1a09bdc9208ede953fcc8e",
- "at": "2026-11-13"
+ "v": "2.8",
+ "code": 19,
+ "apk": "https://raw.githubusercontent.com/Husnet/felicity-releases/main/Felicity-Gubreleme-2.8.apk",
+ "notes": "Yeni: Drenaj sayfası — her vana için bir sıraya verilen suyu ve sıranın sonunda toplanması gereken drenajı (%10, %15, %20) hesaplar; ölçtüğünüz drenaja, EC ve pH'a göre sulama süresi önerir. Ölçümler kaydedilir.",
+ "size": 2089700,
+ "sha256": "a6c85666a11362563311eaba7177311fe03b7690d615e282bad16a218a7fdd87",
+ "at": "2026-12-05"
 }
